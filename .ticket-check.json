@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "action": false,
+  "at": 1798655133,
+  "jiraKey": "ANDROID-4757",
+  "verified": "ok",
+  "firebase": "ok",
+  "fixes": [
+    {
+      "field": "app-version",
+      "from": "1.0.0Developer Notes:*Builds for the first upload (name patt…",
+      "to": "1.0.0",
+      "why": "cleaned: spaces, quotes, look-alike letters or text glued after the value"
+    }
+  ],
+  "problems": []
+}

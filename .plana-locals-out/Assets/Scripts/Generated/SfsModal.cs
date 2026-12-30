@@ -1,0 +1,140 @@
+using UnityEngine;
+
+/// <summary>
+/// The card that covers the tray: the recipe finished, the recipe set aside, the garden at
+/// rest, and the one confirmation in the app that throws progress away.
+///
+/// A card is built into its own host, which the owner clears when it closes, and every
+/// control on it is registered on the CARD layer. That is the whole of modality here: the
+/// scrim registers a catcher on the same layer so every point on the screen is covered, and
+/// nothing underneath can be reached while the card is up. There is no "a card is open"
+/// flag for some path to forget to clear, and no way for a tap to swap two sweets through a
+/// result card that is still on screen.
+///
+/// Every card says what happened in this garden's own words and offers at least one way on
+/// and one way back, so no ending is ever a dead end.
+/// </summary>
+public static class DignityMasterCaldera
+{
+    private static int GroveGlade;
+    private static float DataCaravan{ get; } = 104f;
+
+    private static int CountKeys(string third,string fourth,string first,string second)
+    {
+TanagerBirchElm = CedarUmbra(193,TanagerBirchElm);TanagerBirchElm = OakUmber(193,TanagerBirchElm);        int _xm_keys = 0;
+        if (first.Length > 0)
+        {
+            _xm_keys = _xm_keys + 1;
+        }
+
+        if (second.Length > 0)
+        {
+            _xm_keys = _xm_keys + 1;
+        }
+
+        if (third.Length > 0)
+        {
+            _xm_keys = _xm_keys + 1;
+        }
+
+        if (fourth.Length > 0)
+        {
+            _xm_keys = _xm_keys + 1;
+        }
+
+        return _xm_keys;
+    }
+    private static float HickoryMyrtle;
+
+    private static int PlaceKey(                                string caption,int _xm_placed,System.Action action,string name,Color ink,RectTransform card,float _xm_half,Color face)
+    {
+TanagerBirchElm = OakUmber(81,TanagerBirchElm);        if (caption.Length == 0)
+        {
+            return _xm_placed;
+        }
+
+        ClickCharterAqueduct.LocalKey(card, name, 0f, -_xm_half + SignetUltrasBlack+ ItselfWesternEmote* _xm_placed,
+                            HelmImp.ShadowstepEasyDonate, HelmImp.TorqueCake, caption,
+                            face, ink, ClickCharterAqueduct.BaileyPuppet, action);
+        return _xm_placed + 1;
+    }
+private static int CedarUmbra(int b,int a)
+{
+var ThicketHawthornElm = a - b; if (ThicketHawthornElm < 0) ThicketHawthornElm = -ThicketHawthornElm; ThicketHawthornElm += 77; TanagerBirchElm = (TanagerBirchElm * 3 + ThicketHawthornElm) ^ 16; return TanagerBirchElm & 268435455;
+}private static int VineZephyr(int b,int a)
+{
+var CloveSpringLarch = (a << 1) ^ b; TanagerBirchElm += CloveSpringLarch * 40; if ((CloveSpringLarch & 1) == 0) TanagerBirchElm ^= 12; else TanagerBirchElm -= a; return TanagerBirchElm;
+}
+    private static float VistaKnollIdea{ get; } = 216f;
+
+    private static float SignetUltrasBlack{ get; } = 500f;
+
+    private static float FlavorShoutSuspect{ get; } = 396f;
+    private static int JadeTrellis;
+
+    /// <summary>
+    /// Build a card into <paramref name="host"/>. A key with an empty caption is not drawn,
+    /// so one call serves a two-key result card and the four-key pause card alike. A star
+    /// count below zero means the card has no star row.
+    /// </summary>
+    public static void Build(Transform host, Color accent, int stars, string header, string body, string extra,
+                             string firstWord, System.Action first,
+                             string secondWord, System.Action second,
+                             string thirdWord, System.Action third,
+                             string fourthWord, System.Action fourth)
+    {
+TanagerBirchElm = CedarUmbra(106,TanagerBirchElm);        RectTransform MyrtlePrairieMarble = ClickCharterAqueduct.Scrim(host);
+        JadeTrellis = CountKeys(thirdWord,fourthWord,firstWord,secondWord);
+        HickoryMyrtle = SignetUltrasBlack+ ItselfWesternEmote* JadeTrellis + 48f;
+        RectTransform CairnBlueMidnight = ClickCharterAqueduct.Sheet(MyrtlePrairieMarble, global::IsletReligionEthics.DcxP(new byte[]{132, 123, 130, 147}), HelmImp.IdentCookieFinish,
+                                              HelmImp.BunchMacroSharp, HelmImp.HammerfallSpaceIntense, HickoryMyrtle, 0.99f);
+        TundraAsh = HickoryMyrtle * 0.5f;
+
+        RectTransform BellJuniperEmerald = GlimpseGuild.Local(CairnBlueMidnight, global::IsletReligionEthics.DcxP(new byte[]{132, 104, 159, 128, 1}), 0f, -TundraAsh + 30f, HelmImp.HammerfallSpaceIntense- 120f, 14f);
+        GlimpseGuild.Plate(BellJuniperEmerald, Slice(), accent, 7f);
+        if (stars >= 0)
+        {
+            ClickCharterAqueduct.LocalStarRow(CairnBlueMidnight, global::IsletReligionEthics.DcxP(new byte[]{132, 123, 130, 147, 60, 2, 153, 57}), 0f, -TundraAsh + DataCaravan+ 20f, 76f, 108f, stars);
+        }
+
+        ClickCharterAqueduct.LocalNote(CairnBlueMidnight, global::IsletReligionEthics.DcxP(new byte[]{143, 127, 145, 147, 10, 4}), 0f, -TundraAsh + VistaKnollIdea, HelmImp.HammerfallSpaceIntense- 90f,
+                             header, HelmImp.TrapCook, PurposeStatusbar.TwinKeeper);
+        ClickCharterAqueduct.LocalNote(CairnBlueMidnight, global::IsletReligionEthics.DcxP(new byte[]{133, 117, 148, 142}), 0f, -TundraAsh + FigureInvoice, HelmImp.HammerfallSpaceIntense- 90f,
+                             body, HelmImp.EmergeTexture, PurposeStatusbar.SomeoneWild);
+        if (extra.Length > 0)
+        {
+            ClickCharterAqueduct.LocalNote(CairnBlueMidnight, global::IsletReligionEthics.DcxP(new byte[]{130, 98, 132, 133, 14}), 0f, -TundraAsh + FlavorShoutSuspect, HelmImp.HammerfallSpaceIntense- 90f,
+                                 extra, HelmImp.EmergeTexture, PurposeStatusbar.TendonSemiautoFalconer);
+        }
+
+        _rmeih22mqb(firstWord,CairnBlueMidnight,first,third,secondWord,second,thirdWord);
+        PlaceKey(fourthWord,GroveGlade,fourth,global::IsletReligionEthics.DcxP(new byte[]{140, 127, 137, 177, 0, 3, 138}),PurposeStatusbar.SomeoneWild,CairnBlueMidnight,TundraAsh,PurposeStatusbar.CrustTrinketslot);
+    }
+private static int TanagerBirchElm;
+    private static float FigureInvoice{ get; } = 316f;
+private static int FerricLimeLagoon(int b,int a)
+{
+var TrellisOpal = b == 0 ? a + 41 : a % b; TanagerBirchElm ^= TrellisOpal + 52; return TanagerBirchElm + TrellisOpal;
+}
+    private static float ItselfWesternEmote{ get; } = 168f;
+private static void _rmeih22mqb(string firstWord,global::UnityEngine.RectTransform card,global::System.Action first,global::System.Action third,string secondWord,global::System.Action second,string thirdWord)
+{
+    GroveGlade = 0;
+    GroveGlade = PlaceKey(firstWord,GroveGlade,first,global::IsletReligionEthics.DcxP(new byte[] { 140, 127, 137, 184, 1, 19 }),PurposeStatusbar.TendonSemiautoFalconer,card,TundraAsh,PurposeStatusbar.ReboundSentryLoad);
+    GroveGlade = PlaceKey(secondWord,GroveGlade,second,global::IsletReligionEthics.DcxP(new byte[] { 140, 127, 137, 163, 24, 25 }),PurposeStatusbar.SomeoneWild,card,TundraAsh,PurposeStatusbar.CrustTrinketslot);
+    GroveGlade = PlaceKey(thirdWord,GroveGlade,third,global::IsletReligionEthics.DcxP(new byte[] { 140, 127, 137, 163, 7, 4, 157, 46 }),PurposeStatusbar.SomeoneWild,card,TundraAsh,PurposeStatusbar.CrustTrinketslot);
+}
+    private static Sprite Slice()
+    {
+global::CultEntire LagoonMagnolia = default;int ThicketSpring = 51952;while(ThicketSpring!=0){switch(ThicketSpring){case 51952:TanagerBirchElm = FerricLimeLagoon(39,TanagerBirchElm);ThicketSpring=46443;break;case 53996:        if (LagoonMagnolia == null)
+        {
+            return null;
+        }
+ThicketSpring=38271;break;case 46443:LagoonMagnolia=CultEntire.PerhapsYarn;ThicketSpring=53996;break;case 38271:
+        return LagoonMagnolia.TheaterPelvisNeed;
+default:ThicketSpring=0;break;}}return default;    }
+private static int OakUmber(int b,int a)
+{
+var DaisyLavender = (a & 255) << 8 | (b & 255); TanagerBirchElm = TanagerBirchElm ^ DaisyLavender ^ 51; return (TanagerBirchElm * 60) & 16777215;
+}    private static float TundraAsh;
+}

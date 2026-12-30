@@ -1,0 +1,98 @@
+{
+  "_canvas": "tapFrac is [0.5 + (x - 540) / 1200, yFromTop / 2400]. The CanvasScaler matches on HEIGHT at 1080x2400 and the capture device is 1080x2400, so a canvas unit IS a device pixel and fracY is exact; fracX is solved at the midpoint of the 1080 and 1350 canvas widths so it still lands if the device is ever a different aspect. Every figure here is read back out of SfsConfig.cs by a layout mirror, and each tap is proved to sit at least 24 units inside the box of the control it names at both widths.",
+  "_walk": "The tray is reached through the recipe book and the rules sheet rather than straight off PLAY, so the album carries two meta screens as well as the game and no frame repeats - the capture throws away a tap that lands on an already-captured screen. Steps 5 to 7 are three different gameplay events, and each one repaints a 1000x150 banner, which is what makes them distinct to a capture that deduplicates on the mean grey of a thumbnail.",
+  "_safety": "Nothing in this tray can end before the walk does: the move counter only moves on a valid swap and the optional clock is off by default, so a baseline run never ends at all. The idle gardener makes no free swap for 30 seconds and every scripted tap resets it, so a scripted press always wins the race and no frame is a result card by accident. The two lattice taps are legal by construction: on stage one, attempt zero, the generator pins a legal swap to exactly those two cells and a harness proves it. waitLoader is on step one only - the brand card is the only loader in the app and every later screen is a panel switch in the same scene.",
+  "steps": [
+    {
+      "waitLoader": true,
+      "wait": 2.5,
+      "shot": "01_MenuScreen",
+      "screen": "menu",
+      "why": "the hub once the brand card has handed over: the emblem, the stage and star read-outs, the big PLAY key and seven destinations"
+    },
+    {
+      "tapFrac": [
+        0.725,
+        0.55
+      ],
+      "label": "RECIPE BOOK",
+      "control": "hub/RecipeTile",
+      "wait": 2.2,
+      "shot": "02_RecipeBook",
+      "screen": "menu",
+      "why": "the eight recipe cards with the tally each one is waiting on"
+    },
+    {
+      "tapFrac": [
+        0.83,
+        0.9083
+      ],
+      "label": "HOW TO PLAY",
+      "control": "sheet/Tab3",
+      "wait": 2.2,
+      "shot": "03_HowToPlay",
+      "screen": "recipes",
+      "why": "four rule cards with the gesture named on each one, reached from the rail rather than back through the hub"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.825
+      ],
+      "label": "START PLAYING",
+      "control": "rules/StartKey",
+      "wait": 3.2,
+      "shot": "04_GameScreen_Idle",
+      "screen": "rules",
+      "why": "the tray opens: the recipe chips, the banner, the seven by eight lattice and the control shelf"
+    },
+    {
+      "tapFrac": [
+        0.3767,
+        0.5271
+      ],
+      "label": "FIRST SWEET",
+      "control": "game/Cell r4c2",
+      "wait": 2.4,
+      "shot": "05_GameScreen_Selected",
+      "screen": "game",
+      "why": "a sweet is picked: a pink ring on it, a mint glow on every legal partner and the banner turned to NOW TAP A SWEET NEXT TO IT"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.5271
+      ],
+      "label": "SECOND SWEET",
+      "control": "game/Cell r4c3",
+      "wait": 3,
+      "shot": "06_GameScreen_Match",
+      "screen": "game",
+      "why": "the swap takes: the line clears, the tray refills, the move counter drops and the banner pays the points"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.8229
+      ],
+      "label": "HINT",
+      "control": "game/HintKey",
+      "wait": 2.6,
+      "shot": "07_GameScreen_Hint",
+      "screen": "game",
+      "why": "the hint spends a move and rings the two sweets the gardener would trade"
+    },
+    {
+      "tapFrac": [
+        0.8333,
+        0.0692
+      ],
+      "label": "PAUSE",
+      "control": "game/PauseKey",
+      "wait": 2.6,
+      "shot": "08_PauseCard",
+      "screen": "game",
+      "why": "the paused card over the tray, with the live move count and four ways on"
+    }
+  ]
+}

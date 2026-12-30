@@ -1,0 +1,1 @@
+{"ok": true, "total_extracted": 27, "hoisted": 6, "fields_to_linkkey": 3, "fields_to_mtu": 3, "methods_to_linkkey": 6, "methods_to_mtu": 1, "to_registry": 8, "files_touched": 6, "mtu_nth_brace": 1, "mtu_available": true, "fields_pool": 6, "fields_lk_batch": 3, "fields_mtu_batch": 3, "methods_pool": 60, "methods_lk_batch": 9, "methods_mtu_batch": 1, "methods_mtu_batch_fresh": 1}

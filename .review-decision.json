@@ -1,0 +1,6 @@
+{
+  "decision": "autofix",
+  "note": "game panels, check screens 04-06, game elements container positioned too right, it looks like problem with pivot or anchor, fix it",
+  "at": 1798654437,
+  "by": "dashboard"
+}

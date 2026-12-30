@@ -1,0 +1,28 @@
+Fix the sources of project SweetFiestaSugar (platform: unity, ticket ANDROID-4757). Round 1 of 3.
+
+Project: C:/AndroidWorkspace/projects/SweetFiestaSugar
+Generation rules (mandatory): C:/AndroidWorkspace/CLAUDE-unity.md
+Full pipeline log: C:/AndroidWorkspace/projects/SweetFiestaSugar/.unity-pipeline.log
+
+THE MAIN THING is the human's complaint, it matters more than the gate findings (they saw this on the device):
+game panels, check screens 04-06, game elements container positioned too right, it looks like problem with pivot or anchor, fix it
+Find WHICH object/code draws what is complained about and fix the cause. Screenshots
+of the previous build: C:/AndroidWorkspace/projects/SweetFiestaSugar/prompts/screenshots (may be older than the code).
+
+Requirements:
+  * Change ONLY project files. Do not touch template prefabs and assets (rule §00). Fix via
+    your own objects/overrides (C.2, C.18), not by editing the template's base prefabs.
+    Template .cs scripts MAY be edited in place (C.71), except MainThreadUtil.cs and
+    SplashPanel.cs (C.64, never): keep class names, serialized field names and .meta files.
+    Mask materials: only the light _Color tint of ShowInsideMaskBack<N>.mat (C.73).
+    Unity messages (Start, Awake, Update, OnDestroy, OnTrigger*, ...) only call named
+    private methods: no locals, assignments, loops, ifs or lambdas in them (C.74).
+    No public static fields: use static properties ({ get; set; } / { get; }); const,
+    static events and private static fields are fine (C.75).
+  * Fix the cause, not the symptom. Do NOT weaken or bypass checks, delete nothing
+    to pass a gate.
+  * BEFORE FINISHING run ALL pipeline gates yourself and get exit 0:
+        bash C:/AndroidWorkspace/scripts/lib/unity-gates.sh C:/AndroidWorkspace/projects/SweetFiestaSugar
+    If a gate fails — fix and run again. A gate marked soft is acceptable, HARD is not.
+  * Do not start the build and do not touch the pipeline — autofix will do the rebuild and the screenshot comparison.
+  * At the end of the answer, one line: what exactly you changed (files and gist).

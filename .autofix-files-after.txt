@@ -1,0 +1,57 @@
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/button_rect.png|28618|1798641839.5372326000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/button_round.png|75335|1798641839.8842689000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/icon_home.png|46859|1798641840.2443504000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/icon_pause.png|65292|1798641840.6163243000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/logo.png|172946|1798641840.9910668000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/reel_grid.png|648398|1798641838.0549342000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/sprite_1.png|62994|1798641841.4540450000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/sprite_2.png|52211|1798641841.8162128000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/sprite_3.png|69843|1798641842.1986728000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/sprite_4.png|68870|1798641842.5530550000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Sprites/sprite_5.png|52803|1798641842.8965979000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Textures/_BASE/Backgrounds/bg_game.png|1290140|1798641839.1811254000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Textures/_BASE/Backgrounds/bg_main.png|1290140|1798641842.9870804000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Art/Textures/game_icon.png|371631|1798641902.7072776000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Editor/Generated/ObfuscateBuildHook.cs|29946|1798652464.3259967000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Editor/Generated/WhiteBuild.cs|29752|1798652464.3029986000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Resources/pushNotificationsSettings.asset|706|1798652459.7454966000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scenes/Scene.unity|31702|1798639867.7200317000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsApp.cs|7572|1798638876.5061771000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsArt.cs|5546|1798638592.1090498000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsBoard.cs|21240|1798638075.9449468000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsConfig.cs|20823|1798654987.7641593000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsDailyView.cs|5976|1798640485.9141576000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsGameView.cs|48980|1798640479.2520703000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsGardenView.cs|6666|1798639469.6909580000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsGenerator.cs|13853|1798640615.1753501000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsMapView.cs|7238|1798639395.9117892000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsMenuView.cs|8808|1798639614.8509596000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsModal.cs|4791|1798638847.3459407000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsOptionsView.cs|8975|1798640430.0088253000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsPalette.cs|8797|1798640430.0088253000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsPointerRouter.cs|12174|1798638638.0270898000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsRecipeView.cs|6111|1798639423.4119181000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsRewardView.cs|5376|1798639523.1436587000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsRng.cs|2880|1798637810.5513355000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsRulesView.cs|6065|1798639600.7697474000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsSolver.cs|9952|1798638202.4567344000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsStages.cs|14021|1798638424.8021322000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsStore.cs|14623|1798638703.4674619000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsText.cs|6570|1798637797.4374976000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsUi.cs|25780|1798638569.2538927000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SfsWidgets.cs|23631|1798639620.7467570000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/SplashController.cs|15472|1798638955.5806255000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/TemplatePlaceholderGuard.cs|3898|1798652481.5922539000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/Generated/TmpContrastGuard.cs|5819|1798652481.5957188000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/LinkStringKey.cs|107|1795433882.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/Scripts/MainThreadUtil.cs|197608|1798546828.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/TextMesh Pro/Resources/Font Materials/font SDF.asset|183591|1798641867.9913460000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset|14100|1796379598.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset|5620|1795426523.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/TextMesh Pro/Resources/TMP Settings.asset|1889|1796379598.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/TextMesh Pro/Sprites/EmojiOne.json|4122|1795426523.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/TextMesh Pro/Sprites/EmojiOne.png|112319|1795426523.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/_EXT [DEL]/_HLP/Editor/EditorScreenshotExtension.cs|1296|1795426559.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/_EXT [DEL]/_HLP/Editor/PushNotificationsSettingsImporter.cs|51994|1795445316.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/_EXT [DEL]/_HLP/Editor/TextToTextMeshPro.cs|7014|1795426559.0000000000
+/c/AndroidWorkspace/projects/SweetFiestaSugar/Assets/_EXT [DEL]/_HLP/Editor/UnityGuidRegenerator.cs|9469|1795426523.0000000000
